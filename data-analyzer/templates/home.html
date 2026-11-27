@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Data Analyzer</title>
+    </head>
+    <body>
+        <h1>Home Page</h1>
+        <p>This is a sample paragraph</p>
+        {% for profile in profiles %}
+        <h2>{{ profile.id }}</h2>
+        <p> {{profile.name}} </p>
+        <p> {{profile.age}} </p>
+        {% endfor %}
+    </body>
+</html>
